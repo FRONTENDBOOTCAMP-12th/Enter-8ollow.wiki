@@ -2,7 +2,7 @@
 
 ## [Project Backlog](https://github.com/orgs/FRONTENDBOOTCAMP-12th/projects/3) 📝
 
-## Progress
+## Progress 🏃
 <details>
 <summary>  데일리 스크럼 💬 </summary>
 <div markdown="1">

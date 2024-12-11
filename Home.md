@@ -39,6 +39,12 @@
 ### JS 스타일 가이드 
 [airbnb](https://github.com/airbnb/javascript)
 
+### .env 파일 추가
+
+```js
+VITE_PB_URL = https://follow-eight.pockethost.io/
+VITE_PB_API = $VITE_PB_URL/api
+```
 
 ### 폴더구조 
 

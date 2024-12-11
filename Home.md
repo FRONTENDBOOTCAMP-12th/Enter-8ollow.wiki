@@ -64,3 +64,7 @@
 VITE_PB_URL = https://follow-eight.pockethost.io/
 VITE_PB_API = $VITE_PB_URL/api
 ```
+
+pockethost superuser
+id : rnlduadns@gmail.com
+pw : wkadhsek66

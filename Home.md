@@ -32,19 +32,13 @@
 |:---:|:---:|:---:|:---:|
 |12.10 ~ 12.14|12.15 ~ 12.19|12.20 ~ 12.27|12.28 ~ 12.30|
 
+*** 
 
 ## 💬 코드 컨벤션 
 
 
 ### JS 스타일 가이드 
 [airbnb](https://github.com/airbnb/javascript)
-
-### .env 파일 추가
-
-```js
-VITE_PB_URL = https://follow-eight.pockethost.io/
-VITE_PB_API = $VITE_PB_URL/api
-```
 
 ### 폴더구조 
 
@@ -59,3 +53,14 @@ VITE_PB_API = $VITE_PB_URL/api
     ㄴㄴ[컴포넌트]
 
 - pages(페이지)
+
+***
+
+## 패키지 개인 설정 
+
+### .env 파일 추가
+
+```js
+VITE_PB_URL = https://follow-eight.pockethost.io/
+VITE_PB_API = $VITE_PB_URL/api
+```

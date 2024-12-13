@@ -94,7 +94,7 @@ rule : 컴포넌트의 js, css는 컴포넌트 명의 폴더로 묶는다.
 ### .env 파일 추가
 
 ```js
-VITE_PB_URL = https://follow-eight.pockethost.io/
+VITE_PB_URL = https://follow-eight.pockethost.io
 VITE_PB_API = $VITE_PB_URL/api
 ```
 

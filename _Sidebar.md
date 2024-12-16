@@ -20,7 +20,7 @@
 <summary>  주간 스프린트 ✏️ </summary>
 <div markdown="1">
 
-- 아직 없어용
+- [[1주차] 스프린트 회의](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98--(2024.12.14))
 
 </div>
 </details>

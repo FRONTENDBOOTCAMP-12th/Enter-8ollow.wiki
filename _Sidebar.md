@@ -30,7 +30,7 @@
 <div markdown="1">
 
 - [김수정 회고록](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B%EA%B9%80%EC%88%98%EC%A0%95%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
-- [명재휘 회고록]()
+- [명재휘 회고록](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B%EB%AA%85%EC%9E%AC%ED%9C%98%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D#1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 - [박윤경 회고록](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B%EB%B0%95%EC%9C%A4%EA%B2%BD%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [성유진 회고록](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B%EC%84%B1%EC%9C%A0%EC%A7%84%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)
 - [정성민 회고록](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B%EC%A0%95%EC%84%B1%EB%AF%BC%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EA%B3%A0%EB%A1%9D)

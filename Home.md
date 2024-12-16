@@ -113,3 +113,8 @@ pw : wkadhsek66
 #### pockethost DB 수정 하고 싶을 때 
 
 pockethost 사이트 접속 - 로그인 - follow-eight admin을 클릭
+
+---
+### figma 주소 
+
+https://www.figma.com/design/kw6F0ieWRmXHYdqNu1Xmc2/EnterEuid-(Copy)?node-id=0-1&p=f&t=ZEg7D5Iv3U3MiPDp-0

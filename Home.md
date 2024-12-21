@@ -119,6 +119,6 @@ pw : wkadhsek66
 pockethost 사이트 접속 - 로그인 - follow-eight admin을 클릭
 
 ---
-### <img src="https://github.com/user-attachments/assets/2137295b-6141-4fa7-9af2-6070521b7ce4" width="15" height="15"> figma 주소  
+### <img src="https://github.com/user-attachments/assets/2137295b-6141-4fa7-9af2-6070521b7ce4" width="20" height="20"> figma 주소  
 
 https://www.figma.com/design/kw6F0ieWRmXHYdqNu1Xmc2/EnterEuid-(Copy)?node-id=0-1&p=f&t=ZEg7D5Iv3U3MiPDp-0

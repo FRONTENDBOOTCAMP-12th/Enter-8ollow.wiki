@@ -79,7 +79,7 @@ Resolved #이슈번호
 
 rule: 타입은 대문자로 시작한다. 
 
-### 폴더구조 
+### 🗂️ 폴더구조 
 
 - asset(정적 이미지)
 
@@ -97,7 +97,7 @@ rule : 컴포넌트의 js, css는 컴포넌트 명의 폴더로 묶는다.
 
 ***
 
-## 패키지 개인 설정 
+## <img src="https://github.com/user-attachments/assets/698f1964-6a54-4fa7-bb9a-9eff27c4c287" width="20" height="20"> 패키지 개인 설정
 
 ### .env 파일 추가
 
@@ -116,6 +116,6 @@ pw : wkadhsek66
 pockethost 사이트 접속 - 로그인 - follow-eight admin을 클릭
 
 ---
-### figma 주소 
+### <img src="https://github.com/user-attachments/assets/2137295b-6141-4fa7-9af2-6070521b7ce4" width="15" height="15"> figma 주소  
 
 https://www.figma.com/design/kw6F0ieWRmXHYdqNu1Xmc2/EnterEuid-(Copy)?node-id=0-1&p=f&t=ZEg7D5Iv3U3MiPDp-0

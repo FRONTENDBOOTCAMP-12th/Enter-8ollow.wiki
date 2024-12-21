@@ -2,7 +2,7 @@
 
 ## [Project Backlog](https://github.com/orgs/FRONTENDBOOTCAMP-12th/projects/3) 📝
 
-## [디자인 시안](https://www.figma.com/design/kw6F0ieWRmXHYdqNu1Xmc2/EnterEuid-(Copy)?node-id=0-1&p=f&t=ZEg7D5Iv3U3MiPDp-0) <img src="https://github.com/user-attachments/assets/2137295b-6141-4fa7-9af2-6070521b7ce4" width="20" height="20"> 
+## [Figma](https://www.figma.com/design/kw6F0ieWRmXHYdqNu1Xmc2/EnterEuid-(Copy)?node-id=0-1&p=f&t=ZEg7D5Iv3U3MiPDp-0) <img src="https://github.com/user-attachments/assets/2137295b-6141-4fa7-9af2-6070521b7ce4" width="20" height="20"> 
 
 ## Progress 🏃
 <details>

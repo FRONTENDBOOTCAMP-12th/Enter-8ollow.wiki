@@ -46,6 +46,9 @@
 
 
 ### JS 스타일 가이드 
+
+<img src="https://github.com/user-attachments/assets/236e6a91-7571-45d1-b8c0-6b6d42307187" width="30" height="40">
+
 [airbnb](https://github.com/airbnb/javascript)
 
 ### 커밋컨벤션

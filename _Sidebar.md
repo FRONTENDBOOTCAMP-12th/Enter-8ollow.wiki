@@ -11,6 +11,11 @@
 - [2024.12.11](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.11))
 - [2024.12.12](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.12))
 - [2024.12.13](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.13))
+- [2024.12.16](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.16))
+- [2024.12.17](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.17))
+- [2024.12.18](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.18))
+- [2024.12.19](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.19))
+- [2024.12.20](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.20))
 
 
 </div>
@@ -21,6 +26,7 @@
 <div markdown="1">
 
 - [[1주차] 스프린트 회의](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B1%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98--(2024.12.14))
+- [[2주차] 스프린트 회의](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%5B2%EC%A3%BC%EC%B0%A8%5D-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98--(2024.12.19))
 
 </div>
 </details>

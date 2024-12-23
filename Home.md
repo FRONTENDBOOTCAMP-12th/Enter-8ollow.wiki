@@ -98,6 +98,16 @@ rule: 타입은 대문자로 시작한다.
 
 rule : 컴포넌트의 js, css는 컴포넌트 명의 폴더로 묶는다. 
 
+### --> 컴포넌트화 
+
+#### 파일 네이밍
+폴더와 파일들의 이름은 파스칼케이스로 정한다. ex)RegionMenu.js
+파일과 클래스의 이름은 동일하게 정한다. ex)class RegionMenu
+
+### css파일
+짧을 경우 - static으로 js파일 안에 포함
+길 경우 - js로 분리하여 export : RegionMenuCSS.js
+
 ***
 
 ## <img src="https://github.com/user-attachments/assets/698f1964-6a54-4fa7-bb9a-9eff27c4c287" width="20" height="20"> 패키지 개인 설정

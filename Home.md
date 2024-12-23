@@ -105,8 +105,8 @@ rule : 컴포넌트의 js, css는 컴포넌트 명의 폴더로 묶는다.
 파일과 클래스의 이름은 동일하게 정한다. ex)class RegionMenu
 
 ### css파일
-짧을 경우 - static으로 js파일 안에 포함
-길 경우 - js로 분리하여 export : RegionMenuCSS.js
+- 짧을 경우 - static으로 js파일 안에 포함
+- 길 경우 - js로 분리하여 export : RegionMenuCSS.js
 
 ***
 

@@ -17,7 +17,7 @@
 |1|2|3|4|5|6|7|
 |8|9|[10](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.10))|[11](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.11))|[12](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.12))|[13](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.13))|14|
 |15|[16](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.16))|[17](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.17))|[18](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.18))|[19](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.19))|[20](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.20))|21|
-|22|23|24|25|26|27|28|
+|22|23|24|25|[26](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2024.12.26))|27|28|
 |29|30|31|||||
 
 ### (2025.01)

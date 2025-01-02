@@ -23,7 +23,7 @@
 ### (2025.01)
 |일|월|화|수|목|금|토|
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-||||1|2|3||
+||||1|[2](https://github.com/FRONTENDBOOTCAMP-12th/Enter-8ollow/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-(2025.1.2))|3||
 
 ***
 

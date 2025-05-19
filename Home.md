@@ -124,7 +124,7 @@ VITE_PB_API = $VITE_PB_URL/api
 
 pockethost superuser
 
-id : rnlduadns@gmail.com
+id : 성유진 팀원 gmail
 pw : wkadhsek66
 
 #### pockethost DB 수정 하고 싶을 때 
